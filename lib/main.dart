@@ -10,7 +10,7 @@ void main() {
 }
 
 class MqttConfig {
-  // Android / iOS / Desktop
+  // Android / iOS / Desktop1
   static const String tcpServer = 'broker.emqx.io';
   static const int tcpPort = 1883;
 
